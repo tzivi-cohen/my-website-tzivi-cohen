@@ -1,0 +1,177 @@
+.hero-section {
+    background: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.85)), url('../images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+    text-align: center;
+}
+.hero-container h2 {
+    font-size: 2.3rem; 
+    color: #004d40;
+    margin-bottom: 20px;
+}
+.hero-container p {
+    font-size: 1.1rem; 
+    color: #555;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+}
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.about-text {
+    font-size: 1.1rem;
+    color: #444;
+    text-align: center;
+    max-width: 950px;
+    margin: 0 auto 40px auto; 
+}
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+    text-align: center;
+}
+.stat-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 40px 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    border: 1px solid transparent; 
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+.stat-card:hover {
+    transform: translateY(-6px); 
+    box-shadow: 0 12px 25px rgba(255, 152, 0, 0.12); 
+    border-color: #ff9800;
+}
+.stat-number {
+    font-size: 4rem; 
+    font-weight: bold;
+    color: #ff9800; 
+    display: block;
+    margin-bottom: 5px;
+}
+.stat-label {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #004d40;
+}
+.gallery-section {
+    background-color: #f1f8f6;
+    text-align: center;
+}
+.css-slider-container {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+.css-slider-container input[type="radio"] {
+    display: none;
+}
+.slider-track-window {
+    width: 100%;
+    overflow: hidden;
+}
+.gallery-grid-track {
+    display: flex;
+    width: 200%; 
+    transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+    gap: 20px;
+    padding: 15px 0;
+}
+.gallery-item-box {
+    width: calc(16.666% - 14px); 
+    aspect-ratio: 4 / 3; 
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.gallery-item-box:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(0, 77, 64, 0.12);
+}
+.slider-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+#slide-ctrl-1:checked ~ .slider-track-window .gallery-grid-track { transform: translateX(0%); }
+#slide-ctrl-2:checked ~ .slider-track-window .gallery-grid-track { transform: translateX(50%); }
+.slider-arrows {
+    display: none;
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    z-index: 10;
+}
+.arrow-btn {
+    position: absolute;
+    background: rgba(0, 150, 136, 0.9); 
+    color: white;
+    width: 45px;
+    height: 45px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.3rem;
+    pointer-events: auto;
+}
+.next-arrow { left: 10px; }
+.prev-arrow { right: 10px; }
+#slide-ctrl-1:checked ~ .arrow-set-1 { display: block; }
+#slide-ctrl-2:checked ~ .arrow-set-2 { display: block; }
+.testimonials-section {
+    padding: 60px 0;
+}
+.testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 40px;
+}
+.testimonial-card {
+    background: #fffbf5; 
+    border-radius: 12px;
+    padding: 35px 30px; 
+    border-right: 5px solid #ff9800; 
+    text-align: right;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-right-width 0.3s ease;
+}
+.testimonial-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 12px 25px rgba(0, 77, 64, 0.08); 
+    border-right-width: 8px; 
+}
+.quote {
+    font-size: 1.15rem; 
+    color: #333;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+.author {
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: #ff9800;
+}
+@media (max-width: 900px) {
+    .stats-grid { grid-template-columns: 1fr; gap: 20px; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .hero-buttons { flex-direction: column; align-items: center; }
+}
+@media (max-width: 600px) {
+    .gallery-grid-track { width: 600%; }
+    .gallery-item-box { width: calc(16.666% - 10px); }
+    #slide-ctrl-2:checked ~ .slider-track-window .gallery-grid-track { transform: translateX(83.333%); }
+}

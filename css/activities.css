@@ -1,0 +1,82 @@
+.activities-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 35px !important; 
+    margin-top: 50px !important;
+    padding: 15px 0 !important;
+    max-width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.data-card {
+    background: #ffffff !important;
+    border-radius: 12px !important;
+    padding: 25px 30px !important;
+    box-shadow: 0 4px 15px rgba(0, 77, 64, 0.04) !important;
+    border: 1px solid #e0f2f1 !important;
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+.data-card:hover {
+    transform: translateY(-3px) !important;
+    border-color: #009688 !important;
+    box-shadow: 0 8px 25px rgba(0, 150, 136, 0.1) !important;
+}
+.data-card > div:first-child {
+    flex: 1 !important;
+    text-align: right !important;
+}
+.data-card > div:last-child {
+    display: flex !important;
+    align-items: center !important;
+    gap: 25px !important; 
+    text-align: left !important;
+}
+.card-title {
+    font-size: 1.25rem !important;
+    color: #004d40 !important;
+    font-weight: 700 !important;
+    margin: 0 0 8px 0 !important;
+}
+.card-text {
+    color: #666666 !important;
+    font-size: 0.95rem !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+}
+.card-price {
+    font-size: 1.4rem !important;
+    font-weight: 800 !important;
+    color: #ff9800 !important; 
+    margin: 0 !important;
+    white-space: nowrap !important;
+}
+.data-card .btn {
+    display: inline-block !important;
+    padding: 10px 22px !important;
+    font-size: 0.9rem !important;
+    font-weight: 600 !important;
+    border-radius: 6px !important;
+    white-space: nowrap !important;
+    background-color: #009688 !important;
+    color: #ffffff !important;
+    text-decoration: none !important;
+    transition: background-color 0.2s ease !important;
+}
+.data-card .btn:hover {
+    background-color: #004d40 !important;
+}
+@media (max-width: 650px) {
+    .data-card {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 20px !important;
+        padding: 20px !important;
+    }
+    .data-card > div:last-child {
+        width: 100% !important;
+        justify-content: space-between !important;
+    }
+}

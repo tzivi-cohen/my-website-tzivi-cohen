@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>פרטי פעילות - שרים ביחד</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/activities.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-area">
+                <a href="../index.html"><img src="../images/logo.png" alt="לוגו" class="nav-logo"></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">דף הבית</a></li>
+                    <li><a href="activities.html" class="active">פעילויות והרשמה</a></li>
+                    <li><a href="donate.html">לתרומות</a></li>
+                    <li id="nav-profile"><a href="profile.html">אזור אישי</a></li>
+                    <li id="nav-admin"><a href="admin.html">ניהול</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons"></div>
+        </div>
+    </header>
+
+    <main class="main-content" style="padding: 40px 20px; max-width: 800px; margin: 0 auto;">
+        <div class="detail-card" style="background: white; padding: 30px; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: center;">
+            <img src="../images/gallery112.JPG" alt="תמונת פעילות" style="width: 100%; max-height: 350px; object-fit: cover; border-radius: 8px; margin-bottom: 20px;">
+            <h1 id="det-title" style="color: #004d40; margin-bottom: 10px;">טוען פעילות...</h1>
+            <p id="det-date" style="color: #009688; font-weight: bold; margin-bottom: 15px;"></p>
+            <p id="det-text" style="font-size: 1.1rem; line-height: 1.6; color: #555; margin-bottom: 30px;"></p>
+            <div style="font-size: 1.5rem; font-weight: bold; color: #ff9800; margin-bottom: 20px;" id="det-price"></div>
+            
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <button id="btn-det-register" class="btn btn-primary" style="padding: 12px 30px; font-size: 1.1rem; cursor: pointer;">הרשמה לפעילות זו</button>
+                <a href="activities.html" class="btn btn-outline" style="padding: 12px 30px; text-decoration: none; display: inline-block;">חזרה לפעילויות</a>
+            </div>
+            <p id="register-msg" style="margin-top: 15px; font-weight: bold; color: red;"></p>
+        </div>
+    </main>
+
+    <script src="../script/data.js"></script>
+    <script src="../script/activity-detail.js"></script>
+</body>
+</html>

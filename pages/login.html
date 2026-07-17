@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שרים ביחד - התחברות למערכת</title>
+    <link rel="stylesheet" href="../css/global.css"> 
+    <link rel="stylesheet" href="../css/forms.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-area">
+                <a href="../index.html"><img src="../images/logo.png" alt="לוגו" class="nav-logo"></a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">דף הבית</a></li>
+                    <li><a href="activities.html">פעילויות והרשמה</a></li>
+                    <li><a href="donate.html">לתרומות</a></li>
+                    <li><a href="profile.html">אזור אישי</a></li>
+                    <li><a href="admin.html">ניהול</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container auth-page-wrapper">
+        <div class="form-box">
+            <h3 class="form-main-title">התחברות לחשבון</h3>
+            
+            <form id="loginForm">
+    
+    <div class="form-group">
+        <label>כתובת אימייל</label>
+        <input type="email" name="email" class="form-control" placeholder="name@example.com" required>
+    </div>
+
+    <div class="form-group" style="margin-bottom: 25px;">
+        <label>סיסמה</label>
+        <input type="password" name="password" class="form-control" placeholder="הכניסו את הסיסמה שלכם" required>
+    </div>
+
+    <div id="loginMessage" style="margin-bottom: 15px; color: red; font-weight: bold; font-size: 0.95rem;"></div>
+
+    <button type="submit" class="btn btn-primary submit-auth-btn">כניסה למערכת</button>
+    
+    <p class="auth-switch-text">
+        עדיין אין לכם חשבון? <a href="auth.html">להרשמה לחצו כאן</a>
+    </p>
+</form>
+        </div>
+    </div>
+
+
+    <footer class="main-footer">
+        <div class="container">
+            <p class="footer-tagline">בואו, נהיה משפחה.</p>
+            <div class="contact-info">
+                <span>📧 sharim.be@gmail.com</span>
+                <span>📞 055-673-8053</span>
+                <span>📞 050-419-6070</span>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.85rem; opacity: 0.7;">© 2026 שרים ביחד. כל הזכויות שמורות.</p>
+        </div>
+    </footer>
+            <script src="../script/data.js"></script>
+                    <script src="../script/ls.js"></script>
+
+       <script src="../script/login.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+.auth-page-wrapper {
+    padding: 40px 0;
+    min-height: 72vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.form-box {
+    background: #ffffff;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 77, 64, 0.04);
+    border: 1px solid #e0f2f1;
+    width: 100%;
+    max-width: 440px;
+    box-sizing: border-box;
+}
+.form-main-title {
+    text-align: center;
+    color: #004d40;
+    margin: 0 0 25px 0;
+    font-weight: 700;
+    font-size: 1.4rem;
+}
+.form-group {
+    margin-bottom: 18px;
+    text-align: right;
+}
+.form-group label, .field-main-label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #004d40;
+    font-size: 0.95rem;
+}
+.form-control {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid #cedad6;
+    border-radius: 6px;
+    box-sizing: border-box;
+    font-family: inherit;
+    font-size: 0.95rem;
+    background-color: #fafafa;
+    transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.form-control:focus {
+    border-color: #009688;
+    background-color: #ffffff;
+    outline: none;
+}
+.submit-auth-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #009688;
+    color: #ffffff;
+    border: none;
+    transition: background-color 0.2s ease;
+}
+.submit-auth-btn:hover {
+    background-color: #004d40;
+}
+.auth-switch-text {
+    text-align: center;
+    font-size: 0.92rem;
+    color: #666666;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+.auth-switch-text a {
+    color: #009688;
+    font-weight: bold;
+    text-decoration: none;
+}
+.auth-switch-text a:hover {
+    text-decoration: underline;
+}.radio-hidden {
+    display: none !important;
+}
+.parent-only-fields {
+    display: none;
+}
+#roleParent:checked ~ .parent-only-fields {
+    display: block;
+}
+.role-selection-wrapper {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+.role-option {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px;
+    border: 1px solid #cedad6;
+    border-radius: 6px;
+    cursor: pointer;
+    background-color: #fafafa;
+    font-weight: 600;
+    color: #004d40;
+    transition: all 0.2s ease;
+    text-align: center;
+}
+#roleParent:checked ~ .role-selection-wrapper .opt-parent,
+#roleDonor:checked ~ .role-selection-wrapper .opt-donor {
+    border-color: #009688;
+    background-color: #e0f2f1;
+    color: #009688;
+}

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>דף הבית - שרים ביחד</title>
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-area">
+                <a href="index.html">
+                    <img src="images/logo.png" alt="לוגו שרים ביחד" class="nav-logo">
+                </a>
+            </div>
+            <nav class="main-nav">
+<ul>
+    <li><a href="index.html" class="active">דף הבית</a></li>
+    <li><a href="pages/activities.html">פעילויות והרשמה</a></li>
+    <li><a href="pages/donate.html">לתרומות</a></li>
+    <li id="nav-profile"><a href="pages/profile.html">אזור אישי</a></li>
+    <li id="nav-admin"><a href="pages/admin.html">ניהול</a></li>
+</ul>
+            </nav>
+<div class="auth-buttons">
+    <a href="pages/login.html" id="btn-login" class="btn btn-outline">התחברות</a>
+    <a href="#" id="btn-logout" class="btn btn-outline" style="display: none;">התנתקות</a>
+</div>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="container hero-container">
+            <h2 class="hero-title">משפחה, לפני הכל</h2>
+            <p class="hero-subtitle">ארגון "שרים ביחד" נותן מענה להורים ומשפחות לילדים עם צרכים מיוחדים ומעניק להם מרחב נשימה ושלוה דווקא ברגעים המאתגרים ביותר.</p>
+            <div class="hero-buttons">
+                <a href="pages/activities.html" class="btn btn-primary">לפעילויות הקרובות</a>
+                <a href="pages/donate.html" class="btn btn-secondary">שותפות בתרומה</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about-stats-section">
+        <div class="container">
+            <h3 class="section-title">אודות הארגון ומטרתנו</h3>
+            <p class="about-text">
+                החיים עם ילד חינוך מיוחד הם חיים מאתגרים במשך כל השנה, אך הקושי מתגבר במיוחד כאשר יוצאים מהשגרה – 
+                בחופשות, ימי בחירות וזמנים מורכבים אחרים. באותם ימים, ההורים זקוקים לעזרה שלנו כדי לעבור את הזמן בשלווה 
+                וברוגע. הארגון שלנו דואג להם ומקיים מגוון פעילויות, טיולים ושבתות נופשון חווייתיות.
+            </p>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-number">1,400</span>
+                    <span class="stat-label">מתנדבות עם לב זהב</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">1,426</span>
+                    <span class="stat-label">ילדים מיוחדים ועטופים</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">אהבה וללא מטרות רווח</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section">
+        <div class="container">
+            <h3 class="section-title">רגעים של שמחה מהפעילויות שלנו</h3>
+            
+            <div class="css-slider-container">
+                <input type="radio" name="slider-control" id="slide-ctrl-1" checked>
+                <input type="radio" name="slider-control" id="slide-ctrl-2">
+
+                <div class="slider-track-window">
+                    <div class="gallery-grid-track">
+                        <div class="gallery-item-box"><img src="./images/gallery1.JPG" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery2.JPG" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery3.png" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery4.JPG" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery5.JPG" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery6.JPG" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery7.JPG" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery8.JPG" class="slider-image"></div>
+                        <div class="gallery-item-box"><img src="./images/gallery9.JPG" class="slider-image"></div>
+                    </div>
+                </div>
+
+                <div class="slider-arrows arrow-set-1">
+                    <label for="slide-ctrl-2" class="arrow-btn next-arrow">❮</label>
+                </div>
+                <div class="slider-arrows arrow-set-2">
+                    <label for="slide-ctrl-1" class="arrow-btn prev-arrow">❯</label>
+                </div>
+            </div>
+
+            <div class="gallery-more-btn">
+                <a href="pages/gallery.html" class="btn btn-primary">לגלריה המלאה</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials-section">
+        <div class="container">
+            <h3 class="section-title">הורים מספרים</h3>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="quote">"הימי הנופשון של שרים ביחד נותנים לנו כהורים את הכוח להמשיך הלאה. הילד חוזר מאושר והמתנדבות פשוט מדהימות!"</p>
+                    <span class="author">— משפחת כהן</span>
+                </div>
+                <div class="testimonial-card">
+                    <p class="quote">"הבמועדוניות שלכם בימי החופשות הצלה, אנחנו יכולים לישון קצת בשקט ולדעת שהילד בידיים הכי טובות שיש."</p>
+                    <span class="author">— אמא של דודי</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <footer class="main-footer">
+        <div class="container">
+            <p class="footer-tagline">בואו, נהיה משפחה.</p>
+            <div class="contact-info">
+                <span>📧 sharim.be@gmail.com</span>
+                <span>📞 055-673-8053</span>
+                <span>📞 050-419-6070</span>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.85rem; opacity: 0.7;">© 2026 כל הזכויות שמורות לעמותת שרים ביחד</p>
+        </div>
+    </footer>
+        <script src="script/data.js"></script>
+          <script src="script/actions.js.js"></script>
+
+</body>
+</html>

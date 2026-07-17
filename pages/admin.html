@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>שרים ביחד - פאנל ניהול עמותה</title>
+    <link rel="stylesheet" href="../css/global.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo-area">
+                <a href="../index.html">
+                    <img src="../images/logo.png" alt="לוגו" class="nav-logo">
+                </a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="../index.html">דף הבית</a></li>
+                    <li><a href="activities.html">פעילויות והרשמה</a></li>
+                    <li><a href="donate.html">לתרומות</a></li>
+                    <li><a href="profile.html">אזור אישי</a></li>
+                    <li><a href="admin.html" class="active">ניהול</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container admin-page-container">
+        <h3 class="section-title admin-main-title">פאנל ניהול עמותה</h3>
+        
+        
+        <div class="admin-stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">💰</div>
+                <div class="stat-info">
+                    <span class="stat-label">סך התורמים החודש</span>
+                    <span class="stat-value" id="totalUsersCount"> טוען...</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🎉</div>
+                <div class="stat-info">
+                    <span class="stat-label">פעילויות קרובות</span>
+                    <span class="stat-value" id="activeActivitiesCount">טוען...</span>
+                </div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <div class="stat-info">
+                    <span class="stat-label">סך התורמים החודש</span>
+                    <span class="stat-value" id="totalDonationsSum">0</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="dashboard-table-box admin-form-section">
+            <h4 class="table-box-title">הוספת פעילות חדשה</h4>
+            <form id="addActivityForm" class="admin-grid-form">
+                <div class="form-group">
+                    <label>שם הפעילות</label>
+                    <input type="text" id="actTitle" class="form-control" placeholder="לדוגמה: נופשון שבת חווייתי" required>
+                </div>
+                <div class="form-group">
+                    <label>מחיר לפעילות (₪)</label>
+                    <input type="number" id="actPrice" class="form-control" placeholder="לדוגמה: 150" required>
+                </div>
+                <div class="form-group full-width">
+                    <label>תיאור הפעילות</label>
+                    <textarea id="actText" class="form-control" rows="3" placeholder="פירוט קצר על תוכנית הפעילות, הארוחות וההפעלות..." required></textarea>
+                </div>
+                <div class="form-actions full-width">
+                    <button type="submit" class="btn btn-primary admin-submit-btn">פרסם פעילות חדשה באתר</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="dashboard-table-box">
+            <h4 class="table-box-title">ניהול פעילויות קיימות במערכת</h4>
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>מזהה</th>
+                            <th>שם הפעילות</th>
+                            <th>מחיר לפעילות</th>
+                            <th>פעולות ניהול</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminActivitiesTableBody">
+                        <tr>
+                            <td>#101</td>
+                            <td class="bold-text">נופשון שבת חווייתי</td>
+                            <td class="price-text">₪150</td>
+                            <td><button class="btn btn-danger-action">מחק פעילות</button></td>
+                        </tr>
+                        <tr>
+                            <td>#102</td>
+                            <td class="bold-text">מועדונית ימי בחירות וחופשות</td>
+                            <td class="price-text">₪50</td>
+                            <td><button class="btn btn-danger-action">מחק פעילות</button></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div class="dashboard-table-box">
+            <h4 class="table-box-title">רשימת הרשומים לפעילויות העמותה</h4>
+            <div class="table-responsive">
+                <table class="admin-table">
+                    <thead>
+                        <tr>
+                            <th>שם ההורה</th>
+                            <th>אימייל וטלפון</th>
+                            <th>סוג משתמש</th>
+                            <th>שם הילד (גיל)</th>
+                        </tr>
+                    </thead>
+                    <tbody id="adminUsersTableBody">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="main-footer">
+        <div class="container">
+            <p class="footer-tagline">בואו, נהיה משפחה.</p>
+            <div class="contact-info">
+                <span>📧 sharim.be@gmail.com</span>
+                <span>📞 055-673-8053</span>
+                <span>📞 050-419-6070</span>
+            </div>
+            <p style="margin-top: 20px; font-size: 0.85rem; opacity: 0.7;">© 2026 שרים ביחד. כל הזכויות שמורות.</p>
+        </div>
+    </footer>
+        <script src="../script/data.js"></script>
+                <script src="../script/ls.js"></script>
+
+        <script src="../script/actions.js"></script>
+<script src="../script/dashboard.js"></script>
+
+</body>
+</html>
